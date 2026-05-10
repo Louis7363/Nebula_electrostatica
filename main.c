@@ -29,9 +29,9 @@ void update_position (Charge * tableau_charge, int taille,int width, int height)
                 fy_total += (produit_charges * dy) / r3;
             }
         }
-        tableau_charge[i].vx += fx_total*0.1f;
+        tableau_charge[i].vx += fx_total*0.01f;
         tableau_charge[i].x += tableau_charge[i].vx;
-        tableau_charge[i].vy += fy_total*0.1f;
+        tableau_charge[i].vy += fy_total*0.01f;
         tableau_charge[i].y += tableau_charge[i].vy;
         if (tableau_charge[i].x > width) {
             tableau_charge[i].x = width;
