@@ -1,6 +1,5 @@
 # Nebula_electrostatica
 
 
-
-https://github.com/user-attachments/assets/1da33ca8-322e-4b61-a3c8-bf85cc9732f4
+https://github.com/user-attachments/assets/e29f8d38-c628-44e5-9cf6-09281b7038fb
 
